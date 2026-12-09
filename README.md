@@ -1,6 +1,6 @@
 # SayserTarkovTracker
 
-A Windows desktop map companion for **Escape from Tarkov**. It displays interactive tactical maps with live player tracking from in-game screenshots, raid exfil highlighting from the **O** key panel, plus extracts, quests, spawns, bosses, cultists, custom pins, hazards, and more — styled with a tactical HUD interface (**v2.8.4**).
+A Windows desktop map companion for **Escape from Tarkov**. It displays interactive tactical maps with live player tracking from in-game screenshots, raid exfil highlighting from the **O** key panel, plus extracts, quests, spawns, bosses, cultists, custom pins, hazards, and more — styled with a tactical HUD interface (**v2.8.5**).
 
 Built with **WPF** (.NET 10) and **WebView2**.
 
@@ -93,7 +93,7 @@ Open **SETTINGS** from the top bar (replaces the old screenshot-folder buttons o
 | **Map data** | **Refresh from tarkov.dev** (also runs on startup) rebuilds extracts, quests, spawns, bosses, transits, switches, valuables, battle pass documents, safes, locks, and ground caches from `json.tarkov.dev`. Unchanged API files are skipped. |
 | **Map actions** | **Clear raid exfil highlights** for the current map |
 | **Screenshot maintenance** | **Delete all screenshots** in the configured folder (with confirmation) |
-| **About** | App name and version (**2.8.4**), **Check for updates** (downloads and installs from GitHub Releases) |
+| **About** | App name and version (**2.8.5**), **Check for updates** (downloads and installs from GitHub Releases) |
 
 User preferences are stored in **`settings.json`** next to the executable (not in `%AppData%`). This includes screenshot folder, game resolution, overlay options, last selected map, custom pins per map, and the **Save marker selection** flag. Marker toggle states are saved only when that option is enabled in the **MARKERS** panel.
 

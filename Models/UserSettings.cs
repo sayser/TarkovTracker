@@ -73,7 +73,7 @@ public class UserAppSettings
     public bool CheckForUpdatesOnStartup { get; set; } = true;
 
     /// <summary>
-    /// Release version the user chose to skip (e.g. "2.8.4"). The startup prompt stays
+    /// Release version the user chose to skip (e.g. "2.8.5"). The startup prompt stays
     /// hidden for this version only; a newer release prompts again.
     /// </summary>
     public string SkippedUpdateVersion { get; set; } = "";

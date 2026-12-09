@@ -128,14 +128,17 @@ function updatePlayerMarkerVisual() {
     if (!playerMarkerData) return;
 
     let inverseScale = 1 / scale;
-    const counterRotation = getVisualCounterRotation();
 
     playerMarker.style.left = playerMarkerData.x + 'px';
     playerMarker.style.top = playerMarkerData.y + 'px';
     playerMarker.style.display = 'block';
 
+    // The marker lives inside the rotated map, so a 180° map turn already
+    // moves it to the mirrored spot and swings its facing with the map.
+    // Loot and extract icons are counter-rotated to stay upright; the
+    // player triangle must not be, or it points the wrong way.
     playerMarker.style.transform =
-        `rotate(${playerMarkerData.direction + 180 + counterRotation}deg) scale(${inverseScale})`;
+        `rotate(${playerMarkerData.direction + 180}deg) scale(${inverseScale})`;
 }
 
 function clearMapMarkers() {
